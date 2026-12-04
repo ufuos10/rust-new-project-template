@@ -1,3 +1,12 @@
+rustup:
+	@echo "Installing Rust toolchain..."
+	curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+
+rust-source:
+	@echo "Sourcing Rust environment..."
+	source $HOME/.cargo/env
+
+
 rust-version:
 	@echo "Rust command-line utility versions:"
 	rustc --version 			#rust compiler
